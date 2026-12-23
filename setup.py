@@ -64,7 +64,7 @@ EXTRAS_REQUIRE = {
     ],
     'test': [
         'pylint == 2.14.5',
-        'pytest == 7.1.2',
+        'pytest == 9.0.3',
     ]
 }
 
